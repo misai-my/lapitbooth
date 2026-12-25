@@ -1,5 +1,3 @@
-// Paste the page's link here once and every booking button uses it, for example 'https://www.facebook.com/lapitbooth'
-const FACEBOOK = '';
 const $ = id => document.getElementById(id);
 
 /* try your event name on a card */
@@ -17,8 +15,6 @@ $('tryName').oninput = () => { draw(); $('fName').value = $('tryName').value; };
 /* booking message: made on this phone only, nothing is saved or sent */
 const now = new Date(), today = new Date(now - now.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
 $('fDate').min = today;
-const fb = /^https:\/\/(www\.|m\.)?(facebook\.com|m\.me)\//.test(FACEBOOK) ? FACEBOOK : '';
-if (fb) { $('fb').href = fb; $('fb').hidden = false; }
 $('form').onsubmit = async e => {
   e.preventDefault(); const bad = (m, i) => { $('err').textContent = m; $('err').hidden = false; $(i).focus(); }; $('err').hidden = true;
   if (!$('fDate').value) return bad('Choose your event date.', 'fDate');
@@ -29,7 +25,7 @@ $('form').onsubmit = async e => {
   const lines = ['Date: ' + d]; if (t) lines.push('Start time: ' + t); lines.push('Venue: ' + $('fPlace').value.trim(), 'Event: ' + $('fType').value); if ($('fName').value.trim()) lines.push('Name on the photos: ' + $('fName').value.trim());
   $('msg').value = 'Hi LapitBooth! Are you free on this date?\n\n' + lines.join('\n');
   let ok = true; try { await navigator.clipboard.writeText($('msg').value); } catch { ok = false; }
-  $('done').hidden = false; $('doneMsg').textContent = ok ? (fb ? 'Copied. Open our page, tap Message, then paste it.' : 'Copied. Find LapitBooth on Facebook, tap Message, then paste it.') : 'Press and hold the message below to copy it, then send it to LapitBooth on Facebook.';
+  $('done').hidden = false; $('doneMsg').textContent = ok ? 'Copied. Open Messenger, paste it, and send.' : 'Press and hold the message below to copy it, then paste it in Messenger.';
   if (!ok) $('msg').select(); $('done').scrollIntoView({ block: 'nearest' });
 };
 draw();

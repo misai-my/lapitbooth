@@ -32,3 +32,4 @@ footer{padding:44px 24px;text-align:center}footer img{margin:0 auto 14px}
 @media(max-width:560px){nav{gap:16px;flex-wrap:wrap;justify-content:center;padding-bottom:4px;row-gap:0}nav img{margin:0;flex-basis:100%;height:44px}.designs ul{grid-template-columns:1fr 1fr;gap:12px}.ticket{padding:34px 22px}.ticket ul{font-size:18px}form{grid-template-columns:1fr}.hero{padding-inline:18px}main>section{padding-inline:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:360px){.themes{grid-template-columns:1fr 1fr}.ticket ul{font-size:17px}}
+.links{display:flex;justify-content:center;gap:0 28px;flex-wrap:wrap;margin:8px 0}.links a{color:var(--deep);font-weight:700;padding:10px 0;text-underline-offset:4px}
