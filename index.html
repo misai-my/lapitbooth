@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>LapitBooth | The photobooth that comes to you</title>
+<meta name="description" content="Handheld photobooth for parties and events in the Philippines. We go around your event, make your design, and guests keep their photos with a QR code.">
+<meta name="theme-color" content="#8f190c">
+<meta property="og:type" content="website"><meta property="og:title" content="LapitBooth"><meta property="og:description" content="The photobooth that comes to you. Lapit, ngiti, click."><meta property="og:url" content="https://misai-my.github.io/lapitbooth/"><meta property="og:image" content="https://misai-my.github.io/lapitbooth/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://misai-my.github.io/lapitbooth/"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preload" href="font.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="site.css"></head>
+<body>
+<a class="skip" href="#book">Skip to booking</a>
+<header class="hero">
+  <nav><img src="logo-light.svg" alt="LapitBooth" width="190" height="44"><a href="#designs">Designs</a><a href="#price">Price</a><a href="#questions">Questions</a></nav>
+  <div class="heroIn">
+    <div class="say"><h1>Lapit na!</h1><p class="lead">The photobooth that comes to you. We go around your party, everyone squeezes in, and the photo is yours to keep.</p><a class="btn gold" href="#book">Book your date</a></div>
+    <div class="try">
+      <div id="card" class="card birthday" aria-hidden="true"><i><img src="faces.svg" alt=""></i><i><img src="faces.svg" alt=""></i><i><img src="faces.svg" alt=""></i><b id="cardName">Ana's 7th Birthday</b><img class="mini" id="cardLogo" src="logo-yellow.svg" alt=""></div>
+      <div class="ctl"><label for="tryName">Try your event name</label><input id="tryName" maxlength="34" placeholder="Ana's 7th Birthday" autocomplete="off">
+        <div class="themes" role="group" aria-label="Pick a theme"><button type="button" data-t="birthday" aria-pressed="true">Birthday</button><button type="button" data-t="wedding" aria-pressed="false">Wedding</button><button type="button" data-t="gaming" aria-pressed="false">Gaming</button><button type="button" data-t="pasko" aria-pressed="false">Pasko</button></div></div>
+    </div>
+  </div>
+</header>
+<main>
+<section class="how"><h2>How it works</h2><ol>
+  <li><h3>We come to you</h3><p>No booth in the corner. Stay with your friends, right where the fun is.</p></li>
+  <li><h3>Lapit, ngiti, click</h3><p>Everyone squeezes in close and follows the arrow to the camera.</p></li>
+  <li><h3>Scan and save</h3><p>Guests scan a QR code and save the photo. No app, no sign-up.</p></li></ol></section>
+<section class="designs" id="designs"><h2>Your event, your design</h2><p>These are samples. Tell us your theme and colors, and we'll make one with your event name on it.</p>
+  <ul><li><img src="designs/birthday.webp" alt="Yellow birthday card with party flags and three photos" width="440" height="660" loading="lazy"></li><li><img src="designs/wedding.webp" alt="White wedding card with an arch, leaves and three photos" width="440" height="660" loading="lazy"></li><li><img src="designs/gaming.webp" alt="Neon gaming card with four photos and the words GG WP" width="440" height="660" loading="lazy"></li><li><img src="designs/christmas.webp" alt="Green Christmas card with lights, parols and three photos" width="440" height="660" loading="lazy"></li><li><img src="designs/classic-card.webp" alt="Red curtain card with four photos" width="440" height="660" loading="lazy"></li><li><img src="designs/wedding-group.webp" alt="White wedding card with one large group photo" width="440" height="660" loading="lazy"></li></ul></section>
+<section class="price" id="price"><div class="ticket"><h2>Digital Package</h2><p class="amt"><img src="price.svg" alt="₱3,500" width="340" height="80"><span>for 2 hours</span></p>
+  <ul><li>Unlimited digital photos</li><li>A design with your event name</li><li>Guests save their photos by QR code</li><li>We bring and run the booth</li><li>You get every photo after the event</li></ul>
+  <p class="fine">Extra hours are ₱1,000 each. Travel outside our area is quoted separately.</p><a class="btn" href="#book">Book your date</a></div></section>
+<section class="qa" id="questions"><h2>Questions</h2>
+  <details><summary>How do guests get their photos?</summary><p>They scan the QR code beside their photo with their phone camera, then save it. The online copy stays up for 30 days.</p></details>
+  <details><summary>Do you print photos?</summary><p>We're digital for now. You'll get all the photos, so you can print your favorites anytime.</p></details>
+  <details><summary>Do we need Wi-Fi at the venue?</summary><p>No. We bring our own connection. If the signal is weak, photos go online as soon as it's back.</p></details>
+  <details><summary>How do we hold our date?</summary><p>Message us your date and venue. If we're free, a 50% deposit holds it, and the rest is due before we start.</p></details>
+  <details><summary>What happens to the photos?</summary><p>Online copies are deleted after 30 days. We ask before we post any photo from your event, and we ask parents first when there are children in it.</p></details></section>
+<section class="book" id="book"><div class="bookIn"><div><h2>Book your date</h2><p>Fill this in and we'll turn it into a message you can send to LapitBooth on Facebook. Nothing on this form is saved or sent by this website.</p></div>
+  <form id="form" novalidate>
+    <label>Event date<input id="fDate" type="date" required></label><label>Start time<input id="fTime" type="time"></label>
+    <label class="w">Venue and city<input id="fPlace" maxlength="120" required autocomplete="off"></label>
+    <label>Type of event<select id="fType"><option>Birthday</option><option>Wedding</option><option>Debut</option><option>Christening</option><option>School event</option><option>Company event</option><option>Gaming event</option><option>Other</option></select></label><label>Event name for the photos<input id="fName" maxlength="60" autocomplete="off"></label>
+    <p id="err" class="err" role="alert" hidden></p>
+    <button class="btn gold w" id="make">Copy my message</button>
+    <div id="done" class="w" hidden><p id="doneMsg" role="status"></p><textarea id="msg" readonly rows="9" aria-label="Your booking message"></textarea><a id="fb" class="btn w" target="_blank" rel="noopener noreferrer" hidden>Open LapitBooth on Facebook</a></div>
+  </form></div></section>
+</main>
+<footer><img src="logo-red.svg" alt="LapitBooth" width="180" height="42"><p>Lost your photo? Open the link from your QR code again, or message us within 30 days.</p></footer>
+<script src="site.js"></script></body></html>
